@@ -1,3 +1,4 @@
 **TOC1**: DR1K921328       JPALERMO     RITM33767995: HR213: SAP to Navex Interface  
 **TOC2**: DR1K921345       JPALERMO     RITM33767995: HR213: SAP to Navex Interface `Fix supervisor email address - missing subtype 0010`  
-**TOC3**: DR1K921458       JPALERMO     RITM33767995: HR213: SAP to Navex Interface `Bugs 04/03/2018`
+**TOC3**: DR1K921458       JPALERMO     RITM33767995: HR213: SAP to Navex Interface `Bugs 04/03/2018`  
+**TOC4**: DR1K921459       JPALERMO     RITM33767995: HR213: SAP to Navex Interface `Bugs 04/03/2018 - Fix email/last-name matching`
