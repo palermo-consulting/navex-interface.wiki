@@ -7,3 +7,4 @@
 **TOC6**: DR1K921498       JPALERMO     RITM33767995: HR213: SAP to Navex Interface `Bugs 04/03/2018 - Map rehires to the new hire file.`  
 # Release Cycle 9
 **TOC7**: DR1K921559       JPALERMO     RITM37780597: HR213 Navex interface - Remove Password Column
+**TOC8**: DR1K921560       JPALERMO     RITM37780597: HR213 Navex interface - Change server paths
